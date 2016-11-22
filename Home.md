@@ -1,0 +1,1 @@
+https://daylerees.com/trick-validation-within-models/ тут взял идею реализации валидации в модели. Возможно стоит в репозитории перенести потом.
